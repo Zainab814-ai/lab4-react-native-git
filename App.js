@@ -1,3 +1,4 @@
+// Lab 4: Version Control with Git and GitHub (CS375)
 import React, { useState } from 'react';
 import {
   StyleSheet,
@@ -35,6 +36,7 @@ function ListScreen({ navigation }) {
   const renderItem = ({ item }) => (
     <TouchableOpacity
       style={styles.card}
+      activeOpacity={0.8}
       onPress={() => navigation.navigate('ItemDetails', { item })}
     >
       <Text style={styles.cardTitle}>{item.title}</Text>
@@ -94,7 +96,7 @@ const styles = StyleSheet.create({
   container: {
     flex: 1,
     backgroundColor: '#f5f5f5',
-    padding: 12,
+    padding: 14,
   },
   orientationBadge: {
     textAlign: 'center',
@@ -105,11 +107,11 @@ const styles = StyleSheet.create({
   },
   toggleButton: {
     backgroundColor: '#111',
-    paddingVertical: 10,
-    paddingHorizontal: 16,
-    borderRadius: 8,
+    paddingVertical: 11,
+    paddingHorizontal: 18,
+    borderRadius: 10,
     alignSelf: 'center',
-    marginBottom: 12,
+    marginBottom: 14,
   },
   toggleButtonText: {
     color: '#fff',
@@ -124,7 +126,7 @@ const styles = StyleSheet.create({
     backgroundColor: '#fff',
     padding: 18,
     margin: 6,
-    borderRadius: 10,
+    borderRadius: 12,
     elevation: 2,
   },
   cardTitle: {
